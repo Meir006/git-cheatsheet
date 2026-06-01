@@ -1,0 +1,1 @@
+At first broski , you have to create both local directory and Git repository then connect them . And dont forget to create README.md file for quick explanation of your repository.
